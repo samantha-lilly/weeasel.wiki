@@ -10,11 +10,12 @@ We will need to implement:
 * AWS to store users drawings so they may refer to them later
 
 # Functionality & MVP
-* User authorization: sign up an sing in
+* User authorization: sign up and sign in
 * Having the ability to refer to created drawings later
 * Being able to draw with friends in real time on a canvas
 * Being able to chat with with friends in real time
 * Hosting a pictionary like game where all participants can see whats being drawn as well as guess whats it may be
+* Send receive and accept friend requests
 
 **Bonus Features** 
 * Option for different color themes
