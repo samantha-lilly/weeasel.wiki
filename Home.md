@@ -19,4 +19,20 @@ We will need to implement:
 **Bonus Features** 
 * Option for different color themes
 
+# Technologies and Technical Challenges
+
+The main functionalities of weeasel are Websocekt and Canvas API. Weeasel allows users can have conversation, draw a picture together, and play drawing game with your friends in real-time over the browser.
+
+Backend
+* Express
+* MongoDB
+* Websocket
+
+Frontend
+* Node.js
+* React
+
+### Technical challenges:
+Integration between canvas drawings and AWS storage  
+communication of live status across Websockets between servers.  
 
