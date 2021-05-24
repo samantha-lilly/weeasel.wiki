@@ -37,4 +37,41 @@ Frontend
 Integration between canvas drawings and AWS storage  
 communication of live status across Websockets between servers.  
 
+# Group Members and Work Breakdown
+
+* Project Coordinator: Julia Kim
+* Frontend Lead: Sam Lilly
+* Backend Lead: Robby Balistreri
+* Flex: Tahj Harris
+
+### Monday May 24th
+* Set up websockets infrastructure: Tahj Harris
+* Set up skeleton of all frontend components: Sam Lilly
+* Set up DB schemas: Robby Balistreri
+* Complete User Auth (routes, actions, etc.): Julia Kim
+
+### Tuesday May 25th
+* Design Splash and login/signup views: Sam Lilly
+* Create canvas interaction: Julia Kim
+* Create chat feature: Tahj Harris
+* Set up AWS: Robby Balistreri
+* Initial Heroku setup: Robby Balistreri
+
+### Wednesday May 26th
+* Design Main page/canvas interaction: Sam Lilly
+* Create game logic: Robby Balistreri
+* Finalize websocket integration w/ chat and canvas: Tahj Harris
+* Confirm AWS integration with saved canvases/retrieval: Tahj Harris
+* Create ‘live’ communication of active canvas: Julia Kim
+
+### Thursday May 27th
+* Design and style game components: Sam Lilly
+* Create security/access restrictions based on pages: Julia Kim
+* Create friend request interaction and storage: Robby Balistreri
+* Overflow - Tahj Harris
+
+### Friday May 28th
+* Complete styling overview: 1 + 2: Team
+* General cleanup: Team
+
 
